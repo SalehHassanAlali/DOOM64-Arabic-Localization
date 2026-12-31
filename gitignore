@@ -1,0 +1,16 @@
+# Game binaries (never commit copyrighted assets)
+*.wad
+*.WAD
+*.kpf
+*.KPF
+*.exe
+*.dll
+*.dls
+*.DLS
+
+# Backups and temporary artifacts
+_Backup_Original/
+tmp/
+*.tmp
+*.log
+*.png
